@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rautner Vital – Websites, die wirken</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Rautner Vital</div>
+    <nav>
+      <a href="#home">Start</a>
+      <a href="#services">Leistungen</a>
+      <a href="#process">Ablauf</a>
+      <a href="#projects">Projekte</a>
+      <a href="#team">Team</a>
+      <a href="#contact">Kontakt</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Websites, die wirken</h1>
+      <p>Entwicklung, Gestaltung und Verwaltung digitaler Erlebnisse <br> Persönlich abgestimmt auf Ihr Unternehmen</p>
+      <a href="#contact" class="btn">Projekt starten</a>
+    </div>
+    <canvas id="bg-animation"></canvas>
+  </section>
+
+  <!-- Leistungen -->
+  <section id="services" class="services">
+    <h2>Unsere Leistungen</h2>
+    <div class="service-grid">
+      <div class="card">
+        <h3>Webdesign & Entwicklung</h3>
+        <p>Von der Idee bis zur Umsetzung – moderne Websites mit Effizienz und Eindruck.</p>
+      </div>
+      <div class="card">
+        <h3>Website-Verwaltung</h3>
+        <p>Wir kümmern uns um Updates, Content und Management – Sie behalten den Kopf frei.</p>
+      </div>
+      <div class="card">
+        <h3>Optimierung</h3>
+        <p>Technische und inhaltliche Optimierungen für maximale Reichweite und organisches Wachstum.</p>
+      </div>
+      <div class="card">
+        <h3>Hosting & Betreuung</h3>
+        <p>Schnelle, sichere Server und ein Ansprechpartner, der Sie nicht lange warten lässt.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ablauf -->
+  <section id="process" class="process">
+    <h2>So läuft ein Projekt ab</h2>
+    <div class="timeline">
+      <div class="step">
+        <span class="num">1</span>
+        <h4>Strategie & Konzept</h4>
+        <p>Wir analysieren Ihre Marke, Zielgruppe und Ziele – daraus entsteht ein klares Webkonzept.</p>
+      </div>
+      <div class="step">
+        <span class="num">2</span>
+        <h4>Design & Prototyping</h4>
+        <p>Individuelles UI/UX-Design mit Feedbackrunden und Fotoshootings, bis alles perfekt sitzt.</p>
+      </div>
+      <div class="step">
+        <span class="num">3</span>
+        <h4>Entwicklung</h4>
+        <p>Sauberer Code, Nutzerfreundliche Site, mobiloptimiert – von Frontend bis Backend </p>
+      </div>
+      <div class="step">
+        <span class="num">4</span>
+        <h4>Launch & Betreuung</h4>
+        <p>Wir übernehmen die Veröffentlichung und kümmern uns dauerhaft um Wartung und Support.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projekte -->
+  <section id="projects" class="projects">
+    <h2>Aktuelle Projekte</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <img src="assets/project1.jpg" alt="Projekt 1" />
+        <div class="overlay">
+          <h4>Corporate Website – Fintech AG</h4>
+          <p>Ein eleganter Webauftritt für ein modernes Finanzunternehmen.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="assets/project2.jpg" alt="Projekt 2" />
+        <div class="overlay">
+          <h4>Shop-Plattform – UrbanWear</h4>
+          <p>Fashion E-Commerce mit klarem Design und hoher Conversion.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="assets/project3.jpg" alt="Projekt 3" />
+        <div class="overlay">
+          <h4>Portfolio – Architekturbüro Lenz</h4>
+          <p>Minimalistisch, fokussiert und technisch auf dem neuesten Stand.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section id="team" class="team">
+    <h2>Unser Team</h2>
+    <div class="team-grid">
+      <div class="team-card">
+        <img src="assets/team1.jpg" alt="Teammitglied" />
+        <h4>Jonas Rautner</h4>
+        <p>CEO</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/team2.jpg" alt="Teammitglied" />
+        <h4>Michael Piras</h4>
+        <p>UX/UI Designer</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/team3.jpg" alt="Teammitglied" />
+        <h4>Mirza</h4>
+        <p>UI/UX Designer</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/team3.jpg" alt="Teammitglied" />
+        <h4>Felix Steinberger</h4>
+        <p>IT-Administrator   Front/Backend Developer</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kundenlogos -->
+  <section class="clients">
+    <h2>Unsere Kunden</h2>
+    <div class="client-logos">
+      <img src="assets/client1.svg" alt="Kunde 1" />
+      <img src="assets/client2.svg" alt="Kunde 2" />
+      <img src="assets/client3.svg" alt="Kunde 3" />
+    </div>
+  </section>
+
+  <!-- Kontakt -->
+  <section id="contact" class="contact">
+    <h2>Kontakt aufnehmen</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Ihr Name" required />
+      <input type="email" placeholder="Ihre E-Mail" required />
+      <textarea placeholder="Ihre Nachricht..." required></textarea>
+      <button type="submit" class="btn">Absenden</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Rautner Vital GmbH – Professionelle Weblösungen. Alle Rechte vorbehalten.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
